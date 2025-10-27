@@ -19,6 +19,9 @@ export default defineConfig({
   build: {
     target: 'es2022',
   },
+  ssr: {
+    noExternal: ['react-idle-timer', 'lucide-react']
+  },
   optimizeDeps: {
     // Explicitly include fast-glob, since it gets dynamically imported and we
     // don't want that to cause a re-bundle.
